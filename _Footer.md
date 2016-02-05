@@ -1,1 +1,1 @@
-Copyright @jc
+@2016 Copyright Jean-Christophe Clerval, CESAR
