@@ -14,25 +14,25 @@ GitHub est centré vers l'aspect social du développement. En plus d'offrir l'h�
 
 ##Comment utiliser GitHub ?
 
-1 – Se rendre sur GitHub (https://github.com)
-2 – Créer un compte
-3 – Installer GitShell
+1. Se rendre sur GitHub (https://github.com)
+2. Créer un compte
+3. Installer GitShell
 
 ##Les différentes fonctions de Git
 
 ###Cloner un projet
-1 – Lancer GitShell
-2 – Se placer dans le répertoire cible (à l’aide de la commande cd : Change Directory)
-3 – Lancer la commande « git clone http://github.com/jcclerval/UAV-Experience-CESAR.git »
+1. Lancer GitShell
+2. Se placer dans le répertoire cible (à l’aide de la commande cd : Change Directory)
+3. Lancer la commande « git clone http://github.com/jcclerval/UAV-Experience-CESAR.git »
 
 ###Mettre à jour le Git
-1 – Lancer GitShell
-2 – Se placer dans le répertoire cible (à l’aide de la commande cd : Change Directory)
-3 – Lancer la commande « git pull »
+1. Lancer GitShell
+2. Se placer dans le répertoire cible (à l’aide de la commande cd : Change Directory)
+3. Lancer la commande « git pull »
 
 ###Envoyer ses modifications dans le code
-1 – Lancer GitShell
-2 – Se placer dans le répertoire cible (à l’aide de la commande cd : Change Directory)
-3 – Lancer la commande « git add *fichiers à ajouter* »
-4 – « git commit –m « *Message* »
-5 – « git push »
+1. Lancer GitShell
+2. Se placer dans le répertoire cible (à l’aide de la commande cd : Change Directory)
+3. Lancer la commande « git add *fichiers à ajouter* »
+4. « git commit –m "*Message*" »
+5. « git push »
